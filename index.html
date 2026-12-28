@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>세 자매의 나오시마 여행</title>
+<meta name="claude:search" content="나오시마와 다카마쓰 3박 4일 여행 계획을 담은 한국어 블로그 글이다. 독자는 지역 버튼을 눌러 쇼도시마, 구라시키, 마쓰야마 등 14개 주변 지역의 교통, 볼거리, 일정에 넣는 방법을 펼쳐 보고, 이름을 적어 추가하고 싶은 지역을 신청한다. 세토 내해의 섬과 페리 그림이 있는 여행 가이드 페이지.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1f27);--ink:light-dark(#11272f,#e9f3f5);--soft:light-dark(#4a626b,#a9c2ca);--line:light-dark(#cfdde1,#29454f);--sea:light-dark(#0b6078,#0f4557);--card:light-dark(#fff,#0b1f27);--red:light-dark(#c8371f,#ff8b70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.text{max-width:700px;margin-inline:auto}.wide{max-width:1120px;margin-inline:auto}
+header{background:#bfe4ea;color:#0c2a34}header svg{display:block;width:100%;height:clamp(200px,34vw,400px)}
+header .band{padding-bottom:20px}h1{font-size:clamp(32px,5vw,50px);line-height:1.18;margin:0;max-width:15em;text-wrap:balance}
+header a{display:inline-flex;align-items:center;min-height:46px;margin-top:20px;padding:0 20px;background:#0b4d61;color:#fff;border-radius:6px;font-weight:700;text-decoration:none}
+h2{font-size:clamp(25px,3.4vw,33px);line-height:1.3;margin:1.7em 0 .5em}h3{font-size:20px;line-height:1.45;margin:1.6em 0 .3em}
+.text>:first-child,.wide>h2{margin-top:0}p{margin:0 0 1.1em}li{margin-bottom:.6em}ul{padding-left:1.2em}
+#more{background:var(--sea);color:#fff}#more>.wide>p{max-width:40em}
+fieldset{border:0;margin:0 0 18px;padding:0}legend{padding:0;font-weight:700;margin-bottom:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;line-height:1.3;cursor:pointer;min-height:46px;border-radius:6px}
+.row button{padding:8px 16px;border:1.5px solid #ffffff80;background:transparent;color:#fff;font-weight:500}
+.row button small{font-size:13px;font-weight:400;margin-left:7px}
+.row button:hover{background:#ffffff22}
+.row button[aria-pressed=true]{background:#fff;color:#0b4d61;border-color:#fff;font-weight:700}
+:focus-visible{outline:3px solid #ffb39f;outline-offset:3px}
+.bar{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;margin:26px 0 12px}.bar p{margin:0;font-weight:700}
+#clear{border:0;background:none;color:#fff;text-decoration:underline;text-underline-offset:4px;padding:0 4px}
+#clear[hidden]{display:none}
+#out{display:grid;gap:14px}
+article{background:var(--card);color:var(--ink);border-radius:8px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:8px 36px}
+article h3{font-size:27px;margin:0}article p{margin:0 0 .6em}.time{font-size:21px;font-weight:700;line-height:1.4;color:var(--red)}
+.route,.src{font-size:15px;color:var(--soft);line-height:1.65}.src a{color:inherit}
+article h4{font-size:16px;margin:0 0 2px}article ul{margin:0 0 14px}article li{margin-bottom:.2em}
+form{margin-top:28px;padding-top:24px;border-top:1px solid #ffffff66}form h3{font-size:23px;margin:0 0 .3em}form p{margin:0 0 14px;max-width:40em}
+label{display:block;font-weight:700;margin-bottom:6px}
+.send{display:flex;flex-wrap:wrap;gap:10px}
+#name{font:inherit;flex:1 1 220px;max-width:340px;min-height:50px;padding:0 14px;border:0;border-radius:6px;background:#fff;color:#11272f}
+#send{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:6px;background:#c8371f;color:#fff;font-weight:700;text-decoration:none}
+#send:hover{background:#a92c17}form #msg{margin:12px 0 0;min-height:1.8em;font-weight:500}
+.empty{border:1.5px dashed #ffffff80;border-radius:8px;padding:28px;margin:0}
+hr{border:0;border-top:1px solid var(--line);margin:2.5em 0 1.5em}em{font-style:normal;color:var(--soft);font-size:15px}
+table{display:block;width:max-content;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-collapse:collapse;margin:0 0 1.3em;font-size:16px;line-height:1.6}
+th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;min-width:7em}
+@media(max-width:700px){article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+h1{font-size:30px}h2{font-size:25px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.row button{padding:9px 6px;min-height:62px}.row button small{display:block;margin:3px 0 0;font-size:15px}
+.route,.src,em{font-size:16px}.src a{display:inline-block;padding:4px 0}
+.empty{padding:20px}#clear{min-height:48px}
+#name{flex:1 1 100%;max-width:none}#send{flex:1 1 100%;justify-content:center}
+}
+</style></head><body>
+<header><div class="band"><div class="wide"><h1>세 자매의 나오시마 3박 4일, 예술과 미식과 쉼을 모두 담는 법</h1><a href="#more">추가하고 싶은 지역 고르기</a></div></div>
+<svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="세토 내해의 섬들 사이를 지나는 페리 그림">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5fb3c4"/><stop offset="1" stop-color="#0b6078"/></linearGradient></defs>
+<circle cx="880" cy="92" r="46" fill="#fff3d6"/>
+<path d="M0 170Q120 95 260 140T520 128T760 150T1000 112T1200 150V200H0Z" fill="#9fd0d8"/>
+<path d="M0 185H1200V400H0Z" fill="url(#w)"/>
+<path d="M560 196Q640 92 730 130Q800 84 890 196Z" fill="#5f9f97"/><path d="M730 130Q800 84 890 196H770Q770 150 730 130Z" fill="#478880"/>
+<path d="M-20 236Q70 70 200 128Q300 90 440 236Z" fill="#2f7a68"/><path d="M200 128Q300 90 440 236H270Q262 160 200 128Z" fill="#235f52"/>
+<path d="M-20 232H440Q400 246 200 246T-20 240Z" fill="#ecdcb4"/>
+<path d="M556 194H894Q860 203 725 203T556 194Z" fill="#ecdcb4"/>
+<g><path d="M560 318H880L850 352H590Z" fill="#fff"/><path d="M580 340H861L850 352H590Z" fill="#d9432a"/><path d="M610 286H830V318H610Z" fill="#f4f8f8"/><path d="M650 260H775V286H650Z" fill="#fff"/><path d="M718 232H748V260H718Z" fill="#d9432a"/><path d="M775 286H830V318H800Z" fill="#cddde0"/>
+<path d="M626 296h18v11h-18zM656 296h18v11h-18zM686 296h18v11h-18zM716 296h18v11h-18zM746 296h18v11h-18zM662 268h100v9H662z" fill="#0b4d61"/><path d="M545 356Q720 372 905 356L960 366Q720 384 500 366Z" fill="#d5eef1"/></g>
+<path d="M900 400Q990 270 1090 290Q1160 262 1220 300V400Z" fill="#17483f"/><path d="M1090 290Q1160 262 1220 300V400H1130Q1130 320 1090 290Z" fill="#103a33"/>
+<path d="M60 300q40-9 80 0M250 340q50-10 100 0M400 280q30-7 60 0M960 236q30-7 60 0" stroke="#d5eef1" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg></header>
+<main><div class="band"><div class="text"><p>나오시마 여행을 계획하다 보면 어느새 미술관 리스트부터 길어진다. 지추 미술관과 이에 프로젝트, 베네세 하우스, 그리고 바다 건너 데시마까지. 하지만 이번 여행은 세 자매가 함께 떠나는 일정이다. 한 사람은 미술을 오래 보고 싶고, 한 사람은 가가와의 음식을 놓치고 싶지 않으며, 또 한 사람은 무리한 이동보다 산책과 휴식을 원한다.</p>
+<p>세 사람의 취향을 한 일정에 억지로 끼워 맞추기보다, 함께할 시간과 각자 즐길 시간을 나누면 어떨까? 금요일부터 월요일까지 3박 4일을 기준으로 세 가지 숙박 방식을 비교해 보니, 가장 균형 잡힌 선택은 <strong>나오시마 1박과 다카마쓰 2박</strong>이었다.</p>
+<h2>세 가지 숙박 방식, 무엇이 다를까?</h2>
+<h3>A안: 나오시마 2박 + 다카마쓰 1박</h3>
+<p>섬에서 보내는 시간이 가장 길어 미술관을 꼼꼼히 보고 싶은 여행자에게 잘 맞는다. 베네세 하우스에 묵으면 숙박객만 이용할 수 있는 이센 가이세키도 선택지에 들어온다. 대신 섬 이동이 많고, 다카마쓰 시내를 천천히 둘러볼 시간은 마지막 날 정도로 짧다.</p>
+<h3>B안: 다카마쓰 3박</h3>
+<p>숙소를 한 번도 옮기지 않는 편안함이 가장 큰 장점이다. 짐을 들고 이동하지 않아도 되고, 다마모 공원과 기타하마 앨리, 리쓰린 공원, 온천 같은 시내 일정을 여유롭게 넣을 수 있다. 나오시마는 당일치기로 다녀오므로 섬의 미술을 깊이 즐기기에는 시간이 빠듯하고, 데시마까지 가려면 하루를 따로 떼어야 한다.</p>
+<h3>C안: 나오시마 1박 + 다카마쓰 2박 — 세 취향의 균형</h3>
+<p>나오시마에서 하룻밤 머물며 미술관을 볼 시간을 확보하고, 이후 다카마쓰로 이동해 시내 산책과 식사를 즐긴다. 데시마에 가고 싶은 두 사람과 다카마쓰에서 쉬고 싶은 한 사람이 하루 동안 각자 시간을 보내는 구성도 가능하다. 섬의 밤과 도시의 밤을 모두 경험하면서 숙소 이동은 한 번으로 제한한다.</p>
+<h2>추천 일정: 섬에서 시작해 도시에서 마무리하는 3박 4일</h2>
+<h3>1일차, 금요일: 다카마쓰에서 나오시마로</h3>
+<p>다카마쓰에 도착하면 먼저 <strong>치쿠세이 본점에서 사누키 우동</strong>으로 여행을 시작한다. 이후 항구에서 페리를 타고 나오시마 미야노우라로 이동한다. 원문 계획에는 약 50분, 680엔으로 적혀 있지만, 실제 운항 시각과 요금은 여행일에 다시 확인하는 편이 안전하다.</p>
+<p>오후에는 미술을 더 보고 싶은 사람은 혼무라의 이에 프로젝트와 미나미데라, 안도 뮤지엄을 둘러보고, 다른 두 사람은 숙소에 짐을 풀고 마을을 산책하며 쉬어 간다. 저녁에는 작품이자 목욕탕인 <strong>I♥湯</strong>에 들른 뒤, 섬 식당에서 함께 식사하는 일정이다. Cin.na.mon은 영업 정보가 출처마다 달라 전화 확인을 권한다.</p>
+<h3>2일차, 토요일: 나오시마의 미술과 바다</h3>
+<p>오전에는 세 사람이 함께 <strong>지추 미술관</strong>을 관람한다. 시간 지정 예약이 필요한 곳이므로 세 명의 입장권을 같은 시간대로 확보하는 것이 중요하다. 이후 미술을 더 보고 싶은 사람은 이우환 미술관과 나오시마 신미술관으로 향하고, 다른 두 사람은 베네세 하우스 뮤지엄과 해변에서 여유를 갖는다.</p>
+<p>점심은 혼무라의 아이스나오를 후보로 두고, 오후 일정은 각자 체력과 관심에 맞춰 나눈다. 두 사람은 먼저 15시 35분 페리로 다카마쓰에 가서 체크인하고, 미술을 더 볼 사람은 나오시마 신미술관을 본 뒤 17시 페리 등을 이용하는 구성이다. 원문에는 19시 45분 고속선도 대안으로 나오지만, 그 편을 타면 19시 저녁 약속에는 맞출 수 없으므로 저녁 시간을 늦춰야 한다. 모두 다카마쓰에서 다시 만나 <strong>잇카쿠 다카마쓰점의 호네쓰키도리</strong>를 맛보는 것이 기본 계획이다. 토요일 저녁은 대기가 길 수 있으니 이동 시간까지 넉넉히 잡자.</p>
+<h3>3일차, 일요일: 데시마 팀과 다카마쓰 휴식 팀</h3>
+<p>이날은 각자의 취향을 존중하는 날이다. 미술과 섬 식재료에 관심 있는 두 사람은 다카마쓰에서 데시마로 이동해 <strong>데시마 미술관과 시마 키친</strong>을 즐긴다. 시간이 맞으면 심장음 아카이브도 더할 수 있다. 다만 배편은 일정의 성패를 좌우하므로, 출발 시각과 돌아오는 편을 운항사에서 먼저 확인해야 한다. 시마 키친은 영업 요일과 예약 마감도 함께 확인하고, 원문 기준으로는 2일 전 웹 예약이 필요하다.</p>
+<p>다카마쓰에 남는 사람은 <strong>리쓰린 공원</strong>을 천천히 걷고, 오후에는 붓쇼잔 온천에서 쉬거나 항구 가까운 기타하마 앨리의 카페를 둘러볼 수 있다. 저녁에는 다시 만나 세토우치 해산물 식당을 찾아간다. 후보 식당의 최근 영업시간이 확정되지 않은 경우가 있으니 예약 전에 직접 문의하자.</p>
+<h3>4일차, 월요일: 우동 한 그릇과 마지막 산책</h3>
+<p>귀국 전 아침은 <strong>사카에다 본점 우동</strong>으로 든든하게 시작한다. 비행기 시간에 여유가 있다면 다마모 공원에 잠깐 들를 수 있지만, 공원 운영시간은 출처마다 다르다는 점을 감안해야 한다. 공항 리무진은 비행 출발 시각에 맞춰 여유 있게 탑승한다.</p></div></div>
+<section class="band" id="more"><div class="wide"><h2>여기에 어디를 더해 볼까?</h2>
+<p>3박 4일이 아쉽다면 주변 지역을 더할 수 있다. 가고 싶은 곳을 누르면 가는 방법과 볼거리, 일정에 넣는 방법이 아래에 펼쳐진다. 여러 곳을 함께 골라 비교해도 된다.</p>
+<div id="pick"></div><div class="bar"><p id="count" role="status"></p><button id="clear" type="button">선택 모두 지우기</button></div><div id="out"></div>
+<form id="apply" novalidate><h3>이 지역으로 신청하기</h3><p>고른 지역: <strong id="chosen"></strong></p>
+<label for="name">신청자 이름</label><div class="send"><input id="name" type="text" maxlength="50" autocomplete="name" placeholder="이름을 입력해 주세요" aria-describedby="msg"><a id="send" href="#more">제출하기</a></div>
+<p id="msg" role="status"></p><p>누르면 이름과 지역이 채워진 신청서로 이동한다. 거기서 Submit을 누르면 신청이 끝난다. 이름과 지역은 블로그 운영자에게 전달된다.</p></form></div></section>
+<div class="band"><div class="text"><h2>이 일정이 세 사람에게 고르게 맞는 이유</h2>
+<p>미술을 좋아하는 사람은 지추와 이우환 미술관, 이에 프로젝트, 나오시마 신미술관에 더해 데시마 미술관까지 둘러볼 여지가 있다. 미식 담당은 우동과 섬 식당, 호네쓰키도리, 시마 키친과 다카마쓰의 해산물 저녁을 기대할 수 있다. 쉬고 싶은 사람에게는 섬에서의 휴식 시간, 베네세 해변, 리쓰린 공원과 온천이 남는다.</p>
+<p>무엇보다 매 순간 세 사람이 같은 곳을 봐야 한다는 부담이 줄어든다. 함께 보고 싶은 곳은 같이, 취향이 갈리는 시간은 따로 보낸 뒤 저녁에 다시 모이면 된다. 여행의 만족도는 체크한 장소의 개수보다 서로의 속도를 얼마나 잘 맞췄는지에 달려 있으니까.</p>
+<h2>예약 전에 꼭 확인할 것</h2>
+<ul><li><strong>지추 미술관·나오시마 신미술관·미나미데라·데시마 미술관</strong>은 예약 또는 시간 지정 여부를 확인하고, 세 명의 표를 함께 준비한다.</li><li><strong>시마 키친</strong>은 영업일과 예약 가능 시간을 확인한다. 원문 조사 기준으로 토·일·월 및 공휴일에 영업하며 웹 예약은 2일 전 마감이다.</li><li><strong>베네세 하우스 이센 가이세키</strong>는 베네세 하우스 숙박객 전용이다. 이센이 우선순위라면 숙소 선택부터 달라진다.</li><li><strong>페리와 고속선</strong>은 계절과 날짜에 따라 달라질 수 있다. 특히 데시마 당일치기는 왕복편을 확인한 뒤 미술관과 점심 시간을 배치한다.</li><li>자전거는 세 대를 현장에서 바로 빌릴 수 있다고 단정하지 말고, 마을버스와 무료 셔틀 등 대안도 준비한다.</li><li>원문에 적힌 요금과 영업 정보는 <strong>2026년 12월 23일 조사 기준</strong>이다. 출발 전 공식 사이트에서 휴관일, 요금, 예약 조건을 다시 확인한다. 식당의 영업시간처럼 출처 간 차이가 있거나 최신 확인이 안 된 정보는 직접 문의한다.</li></ul>
+<p>세 자매의 나오시마 여행은 미술관을 많이 도는 일정이면서도, 꼭 모두가 같은 속도로 움직이지 않아도 되는 여행이다. 섬에서 예술을 충분히 만나고, 다카마쓰에서 맛있는 저녁과 느긋한 산책으로 마무리하는 1박+2박 조합. 서로 다른 취향을 가진 가족 여행의 좋은 출발점이 될 수 있다.</p>
+<hr>
+<p><em>이 글은 실제 여행 후기가 아니라, 세 사람의 취향과 2026년 12월 23일 기준으로 조사한 정보를 바탕으로 구성한 여행 계획입니다. 운항·운영 정보와 요금은 변경될 수 있으니 예약 전 공식 안내를 확인하세요.</em></p>
+<p><em>추가 지역의 교통·운영 정보는 2026년 12월 28일에 검색한 자료를 기준으로 했으며, 공식 사이트가 아닌 여행 안내 글도 포함되어 있습니다.</em></p></div></div></main>
+<script>{
+// id, 이름, 버튼 표시, 걸리는 시간, 경로, 볼거리, 일정에 넣는 법, 확인할 것, 출처
+const D='당일',N='1박 추가';
+const G=[
+['세토우치의 다른 섬',[
+['shodo','쇼도시마',D,'페리 약 60분, 고속선 약 35분','다카마쓰항 → 도노쇼항. 편도 페리 700엔, 고속선 1,400엔',['썰물 때만 바닷길이 열리는 엔젤로드','간카케이 계곡과 로프웨이','올리브 공원, 영화 〈스물네 개의 눈동자〉 세트장 마을'],'3일차의 데시마 대신 하루를 쓴다. 섬이 넓어 두세 곳만 고르는 편이 좋다.','엔젤로드는 간조 전후 약 2시간에만 건널 수 있으니 물때부터 확인한다.',[['VELTRA','https://www.veltra.com/jp/japan/kagawa/a/182359'],['카가와현 자료','https://www.pref.kagawa.lg.jp/documents/8266/p03-04.pdf']]],
+['inu','이누지마',D,'오카야마역에서 약 1시간','오카야마역 → 버스 약 50분 → 호덴항 → 배 약 10분. 다카마쓰에서 가면 오카야마까지 약 55분이 더 걸린다',['구리 제련소 유적을 살린 이누지마 세이렌쇼 미술관','마을 곳곳의 이누지마 이에 프로젝트'],'미술을 더 보고 싶은 사람에게 맞는다. 3일차 일요일을 통째로 쓴다.','12~2월은 전 시설이 쉬고, 3~11월은 화~목요일에 쉰다(공휴일 제외). 세이렌쇼 미술관은 2026년 3월부터 가이드 투어로만 관람한다.',[['베네세 아트사이트 공지','https://benesse-artsite.jp/news/20200914-1450.html'],['2026년 보도자료','https://www.benesse-artsite.jp/contact/press/20260227_pressrelease.pdf'],['오카야마 관광','https://www.okayama-kanko.jp/spot/10166']]],
+['megi','메기지마',D,'페리 약 20분','다카마쓰항 → 메기지마. 편도 370엔',['모모타로 전설이 깃든 오니가시마 대동굴','항구 가까이의 조용한 바닷가'],'3일차에 다카마쓰에 남는 사람의 반나절 나들이로 알맞다. 오기지마와 묶어도 하루면 된다.','대동굴로 가는 버스는 계절에 따라 운행하므로 미리 확인한다.',[['루루부','https://rurubu.jp/andmore/spot/80035929'],['다카마쓰항 안내','https://www.pref.kagawa.lg.jp/content/etc/subsite/port_takamatsu/kaisou1st1/index.shtml']]],
+['ogi','오기지마',D,'페리 약 40분','다카마쓰항 → 메기지마 → 오기지마. 편도 510엔',['비탈을 따라 이어지는 집과 좁은 골목','화강암으로 지은 오기지마 등대'],'3일차 산책 코스로 넣는다. 메기지마와 같은 배편이라 함께 들르기 쉽다.','저녁 배가 일찍 끊긴다. 돌아오는 마지막 편을 먼저 확인한다.',[['카가와현 자료','https://www.pref.kagawa.lg.jp/documents/8266/p11-12.pdf'],['운항 안내','https://kagawan.com/megijima-ogijima-ferry/']]]]],
+['가가와현 다른 도시',[
+['koto','고토히라',D,'전철 약 1시간 7분','고토덴 다카마쓰칫코역 → 고토덴 고토히라역. 편도 730엔',['본궁까지 돌계단 785단을 오르는 고토히라궁','참배길의 우동집과 기념품 가게'],'3일차에 다카마쓰에 남는 사람의 당일치기로 맞는다.','안쪽 신사까지 가면 1,368단이다. 쉬고 싶은 사람은 본궁까지만 오른다.',[['에키탄','https://ekitan.com/transit/fare/sf-9079/st-7156'],['루루부','https://rurubu.jp/andmore/article/4553']]],
+['maru','마루가메',D,'JR로 1시간 안팎','다카마쓰역 → 마루가메역. 열차 종류에 따라 다르다',['높은 돌담 위에 선 마루가메성, 역에서 걸어서 약 10분','역 바로 앞 이노쿠마 겐이치로 현대미술관','호네쓰키도리의 본고장에서 먹는 저녁'],'미술과 미식을 반나절에 묶을 수 있다. 3일차 일요일이 좋다.','미술관은 월요일과 12월 25~31일에 쉰다. 4일차 월요일은 피한다.',[['인터넷 뮤지엄','https://www.museum.or.jp/museum/6707'],['아소뷰','https://www.asoview.com/note/6516/']]],
+['kan','간온지',D,'소요 시간은 시각표 확인','다카마쓰역 → JR 요산선 간온지역',['고토히키 공원의 거대한 동전 모양 모래 그림 제니가타 스나에','이웃 미토요시의 지치부가하마 해변에서 보는 노을'],'해변의 노을까지 보려면 오후를 비워 둔다. 3일차에 맞는다.','역에서 해변까지는 거리가 있어 버스 시각을 먼저 확인한다.',[['카가와현 관광협회 지도','https://www.my-kagawa.jp/files/user/site/333a528d489538029d838732715b7eb936cc9f75.pdf']]]]],
+['세토 내해 건너편',[
+['kura','구라시키',D,'오카야마까지 약 55분 + 환승','다카마쓰역 → 쾌속 마린라이너 → 오카야마역 → JR 구라시키역',['흰 벽 창고가 늘어선 미관지구 운하','엘 그레코와 모네를 소장한 오하라 미술관, 역에서 걸어서 약 15분'],'3일차의 데시마 대신 넣거나, 귀국을 하루 늦춰 오카야마와 묶는다.','오하라 미술관은 월요일에 쉰다(공휴일 제외). 12~2월에는 15시에 닫는다.',[['인터넷 뮤지엄','https://www.museum.or.jp/museum/6129'],['skyticket','https://skyticket.jp/guide/537898/']]],
+['oka','오카야마',D,'쾌속 약 55분','다카마쓰역 → 쾌속 마린라이너 → 오카야마역. 1,660엔, 한 시간에 2편가량',['넓은 잔디와 연못의 고라쿠엔 정원','강 건너 검은 외벽의 오카야마성'],'갈아타지 않아 반나절로도 다녀올 수 있다.','세토대교를 건너는 구간이라 바람이 강한 날은 운행 상황을 확인한다.',[['skyticket','https://skyticket.jp/guide/537898/']]],
+['ono','오노미치',N,'오카야마까지 약 55분 + 신칸센 약 30분','다카마쓰역 → 오카야마역 → 신오노미치역. 시내까지 버스를 더 탄다',['언덕 위 센코지와 로프웨이','절과 골목을 잇는 비탈길 산책','오노미치 라멘'],'4일차에 넘어가 1박을 더한다. 히로시마와 이어 가기 좋다.','센코지산 로프웨이는 9:00~17:15에 운행한다. 왕복 700엔.',[['센코지 안내','https://www.nap-camp.com/mag/121573'],['에키탄','https://ekitan.com/timetable/shinkansen/section/901/sf-6489/st-6661']]],
+['hiro','히로시마',N,'오카야마까지 약 55분 + 신칸센 35~40분','다카마쓰역 → 오카야마역 → 노조미 → 히로시마역',['평화기념공원과 평화기념자료관','미야지마의 이쓰쿠시마 신사','히로시마식 오코노미야키'],'미야지마까지 보려면 최소 1박을 더한다. 귀국 공항을 히로시마로 바꾸는 방법도 살펴본다.','평화기념자료관은 12월 30~31일에 쉰다. 어른 200엔.',[['에키탄','https://ekitan.com/transit/article/shinkansen/section/sf-6489_st-4461'],['인터넷 뮤지엄','https://www.museum.or.jp/museum/6331']]]]],
+['시코쿠의 다른 현',[
+['toku','도쿠시마',D,'특급 약 1시간 10분','다카마쓰역 → 특급 우즈시오 → 도쿠시마역',['아와오도리 회관의 춤 공연','비잔 로프웨이에서 보는 시내 전망','나루토 해협의 소용돌이'],'시내만 보면 당일치기로 된다. 나루토까지 가려면 1박을 더한다.','낮 공연은 11·14·15·16시다(2025년판 자료). 소용돌이는 물때를 맞춰야 한다.',[['도쿠시마현 관광 자료','https://www.awanavi.jp/wp-content/uploads/2025/06/2025徳島県観光情報.pdf']]],
+['matsu','마쓰야마',N,'특급 약 2시간 30분','다카마쓰역 → 특급 이시즈치 → 마쓰야마역',['도고 온천 본관','산 위의 마쓰야마성','도미를 얹은 에히메식 도미밥'],'쉬고 싶은 사람에게 가장 잘 맞는다. 4일차에 이동해 온천 마을에서 1박한다.','왕복만 약 5시간이라 당일치기는 권하지 않는다.',[['에키탄','https://ekitan.com/zh-cn/article/ishizuchi']]],
+['kochi','고치',N,'특급 약 2시간 15분','다카마쓰역 → 특급 시만토 → 고치역. 편도 6,320엔(보통차 지정석, 통상기)',['히로메 시장에서 먹는 가쓰오 다타키','천수각과 본전이 함께 남은 고치성'],'미식 담당에게 추천한다. 저녁 시장을 즐기려면 1박을 더한다.','도산선은 큰비에 운행을 멈출 수 있어 날씨를 확인한다.',[['JR 시만토 안내','https://jr-group.jp/shimanto-stop/'],['에키탄','https://ekitan.com/zh-tw/article/shimanto']]]]]];
+const all=G.flatMap(g=>g[1]),$=i=>document.getElementById(i),K='naoshima-regions';
+let sel=[];
+const FORM='https://airtable.com/appZRVJxbDJHamGZp/shrqACin7YGgDbE47';
+const names=()=>all.filter(r=>sel.includes(r[0])).map(r=>r[1]);
+try{const s=JSON.parse(localStorage.getItem(K));if(Array.isArray(s))sel=s.filter(i=>all.some(r=>r[0]===i))}catch{}
+$('pick').innerHTML=G.map(([t,rs])=>`<fieldset><legend>${t}</legend><div class="row">${rs.map(r=>`<button type="button" id="r-${r[0]}" data-r="${r[0]}">${r[1]}<small>${r[2]}</small></button>`).join('')}</div></fieldset>`).join('');
+const card=([,n,d,time,route,see,plan,warn,src])=>`<article><div><h3>${n}</h3><p class="time">${time}</p><p class="route">${route}</p></div><div><h4>볼거리와 먹거리</h4><ul>${see.map(x=>`<li>${x}</li>`).join('')}</ul><h4>일정에 넣는다면</h4><p>${plan}</p><h4>미리 확인할 것</h4><p>${warn}</p><p class="src">출처: ${src.map(([a,u])=>`<a href="${u}">${a}</a>`).join(', ')}</p></div></article>`;
+const link=()=>{const n=$('name').value.trim();$('chosen').textContent=names().join(', ')||'아직 없음';
+ // Airtable 폼은 prefill_필드이름 값으로 칸을 미리 채운다
+ $('send').href=n&&sel.length?`${FORM}?prefill_${encodeURIComponent('이름')}=${encodeURIComponent(n)}&prefill_${encodeURIComponent('추가하고 싶은 지역')}=${encodeURIComponent(names().join(','))}`:'#more'};
+const draw=()=>{
+ for(const b of $('pick').querySelectorAll('button'))b.setAttribute('aria-pressed',sel.includes(b.dataset.r));
+ $('count').textContent=sel.length?`${sel.length}곳 선택`:'아직 고른 곳이 없다';
+ $('clear').hidden=!sel.length;
+ $('out').innerHTML=sel.map(i=>card(all.find(r=>r[0]===i))).join('')||'<p class="empty">위에서 지역을 누르면 여기에 정보가 펼쳐진다.</p>';
+ link();$('msg').textContent='';
+ try{localStorage.setItem(K,JSON.stringify(sel))}catch{}
+};
+// 새로 고른 지역이 맨 위에 온다
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.r;sel=sel.includes(i)?sel.filter(x=>x!==i):[i,...sel];draw()});
+$('clear').addEventListener('click',()=>{sel=[];draw()});
+$('name').addEventListener('input',()=>{link();$('msg').textContent=''});
+$('send').addEventListener('click',e=>{
+ const m=!sel.length?'위에서 지역을 하나 이상 골라 주세요.':!$('name').value.trim()?'신청자 이름을 입력해 주세요.':'';
+ if(m){e.preventDefault();$('msg').textContent=m;if(sel.length)$('name').focus()}else $('msg').textContent='신청서에서 Submit을 누르면 신청이 끝납니다.'});
+$('apply').addEventListener('submit',e=>{e.preventDefault();$('send').click()});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({name:$('name').value}));
+hot?.ready?.(d=>{if(d?.name){$('name').value=d.name;link()}});
+draw();
+}</script></body></html>
